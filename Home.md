@@ -14,7 +14,6 @@
 * [[Base|(API) Base]]
 * [[Button|(API) Button]]
 * [[Checkbox|(API) Checkbox]]
-* [[Close Button|(API) Close Button]]
 * [[Collapsible Category|(API) Collapsible Category]]
 * [[Column List|(API) Column List]]
 * [[Frame|(API) Frame]]
@@ -24,7 +23,6 @@
 * [[List|(API) List]]
 * [[Multichoice|(API) Multichoice]]
 * [[Numberbox|(API) Numberbox]]
-* [[Objects (Internal)|(API) Objects (Internal)]]
 * [[Panel|(API) Panel]]
 * [[Progressbar|(API) Progressbar]]
 * [[Slider|(API) Slider]]
@@ -32,3 +30,6 @@
 * [[Text|(API) Text]]
 * [[Text Input|(API) Text Input]]
 * [[Tooltip|(API) Tooltip]]
+
+# Objects (Internal)
+* [[Close Button|(API) Close Button]]
