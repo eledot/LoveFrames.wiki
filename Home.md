@@ -1,8 +1,8 @@
 # Information
 * [[Getting Started]]
 * [[Objects]]
-* [[Skins]]
-* [[Templates]]
+* [[Skins|Skins (Usage)]]
+* [[Templates|Templates (Usage)]]
 * [[FAQ]]
 
 # Internal Libraries
