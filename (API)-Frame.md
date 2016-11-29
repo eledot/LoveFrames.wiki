@@ -1,37 +1,9 @@
-Information
+#Information
+
 The frame object is a mouse-moveable object meant to serve as a base parent for other objects. It has a close button and can have a custom name. It also has a docking functionality that lets it dock onto other frame objects when being moved with the mouse.
-Example Use
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
+
+# Example Use
+```lua
 local frame = loveframes.Create("frame")
 frame:SetName("Frame")
 frame:CenterWithinArea(unpack(demo.centerarea))
@@ -63,8 +35,10 @@ button.Update = function(object, dt)
         end
     end
 end
+```
 
-Event Callbacks
+# Event Callbacks
+
 OnClose - Called when the object is closed via it's close button 
 - Arguments passed: self [object]
 1
