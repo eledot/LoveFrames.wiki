@@ -3,7 +3,7 @@
 * [[Objects]]
 * [[Skins]]
 * [[Templates]]
-* [[FAQ]](F.A.Q.)
+* [[FAQ]]
 
 # Internal Libraries
 * [[Skins]]
