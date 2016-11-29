@@ -14,13 +14,17 @@ loveframes.templates.Register(template[table])
 ```
 ## Get
 Gets a template 
+
 > Returns 1 value: template [table]
+
 ```lua
 loveframes.templates.Get(name[string])
 ```
 ## GetAvailable
 Gets all available template 
+
 > Returns 1 value: templates [table]
+
 ```lua
 local templates = loveframes.templates.GetAvailable()
 ```
