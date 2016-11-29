@@ -6,9 +6,9 @@
 * [[FAQ]]
 
 # Internal Libraries
-* [[Skins]]
-* [[Templates]]
-* [[Util]]
+* [[Skins|Skin (library)]]
+* [[Templates|Template (library)]]
+* [[Util|Util (library)]]
 
 # Objects (Standard)
 * [[Base]]
