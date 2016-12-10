@@ -1,7 +1,7 @@
 # Information
-The image object is basically just an image with customizable color.
+The image object is basically just an `image` with customizable color.
 
-# Example Use
+## Example Use
 
 ```lua
 local frame = loveframes.Create("frame")
@@ -90,100 +90,223 @@ end
 The image object has no unique event callbacks.
 
 # Methods
-SetImage - Sets the object's image 
-- Note: The argument in this function can be a path to an image or an image already created with love.graphics.newImage.
-1
+## SetImage
+Sets the object's image 
+
+> Note: The argument in this function can be a path to an image or an image already created with `love.graphics.newImage`.
+
+```lua
 object:SetImage(image[string or image])
-GetImage - Gets the object's image 
-- Returns 1 value: image [image]
-1
+```
+
+## GetImage
+Gets the object's image 
+
+> Returns 1 value: image [image]
+
+```lua
 local image = object:GetImage()
-SetColor - Sets the objects color 
-1
+```
+
+## SetColor
+Sets the objects color 
+
+```lua
 object:SetColor(r[number], g[number], b[number], a[number])
-GetColor - Gets the objects color 
-- Returns 4 values: r [number], g [number], b [number], a [number]
-1
+```
+
+## GetColor
+Gets the objects color 
+
+> Returns 4 values: r [number], g [number], b [number], a [number]
+
+```lua
 local r, g, b, a = object:GetColor()
-SetOrientation - Sets the objects orientation 
-1
+```
+
+## SetOrientation
+Sets the objects orientation 
+
+```lua
 object:SetOrientation(orientation[number])
-GetOrientation - Gets the objects orientation 
-- Returns 1 value: orientation [number]
-1
+```
+
+## GetOrientation
+Gets the objects orientation 
+
+> Returns 1 value: orientation [number]
+
+```lua
 local orientation = object:GetOrientation()
-SetScaleX - Sets the object's x scale 
-1
+```
+
+## SetScaleX
+Sets the object's x scale 
+
+```lua
 object:SetScaleX(scalex[number])
-GetScaleX - Gets the object's x scale 
-- Returns 1 value: scalex [number]
-1
+```
+
+## GetScaleX
+Gets the object's x scale 
+
+> Returns 1 value: scalex [number]
+
+```lua
 local scalex = object:GetScaleX()
-SetScaleY - Sets the object's y scale 
-1
+```
+
+## SetScaleY
+Sets the object's y scale 
+
+```lua
 object:SetScaleY(scaley[number])
-GetScaleY - Gets the object's y scale 
-- Returns 1 value: scaley [number]
-1
+```
+
+## GetScaleY
+Gets the object's y scale 
+
+> Returns 1 value: scaley [number]
+
+```lua
 local scaley = object:GetScaleY()
-SetScale - Sets the object's x and y scale 
-1
+```
+
+## SetScale
+Sets the object's x and y scale 
+
+```lua
 object:SetScale(scalex[number], scaley[number])
-GetScale - Gets the object's x and y scale 
-- Returns 2 values: scalex [number], scaley [number]
-1
+```
+
+## GetScale
+Gets the object's x and y scale 
+
+> Returns 2 values: scalex [number], scaley [number]
+
+```lua
 local scalex, scaley = object:GetScale()
-SetOffsetX - Sets the object's x offset 
-1
+```
+
+## SetOffsetX
+Sets the object's x offset 
+
+```lua
 object:SetOffsetX(offsetx[number])
-GetOffsetX - Gets the object's x offset 
-- Returns 1 value: offsetx [number]
-1
+```
+
+## GetOffsetX
+Gets the object's x offset 
+
+> Returns 1 value: offsetx [number]
+
+```lua
 local offsetx = object:GetOffsetX()
-SetOffsetY - Sets the object's y offset 
-1
+```
+
+## SetOffsetY
+Sets the object's y offset 
+
+```lua
 object:SetOffsetY(offsety[number])
-GetOffsetY - Gets the object's y offset 
-- Returns 1 value: offsety [number]
-1
+```
+
+## GetOffsetY
+Gets the object's y offset 
+
+> Returns 1 value: offsety [number]
+
+```lua
 local offsety = object:GetOffsetY()
-SetOffset - Sets the object's x and y offsets 
-1
+```
+
+## SetOffset
+Sets the object's x and y offsets 
+
+```lua
 object:SetOffset(offsetx[number], offsety[number])
-GetOffset - Gets the object's x and y offsets 
-- Returns 2 value: offsetx [number], offsety [number]
-1
+```
+
+## GetOffset
+Gets the object's x and y offsets 
+
+> Returns 2 value: offsetx [number], offsety [number]
+
+```lua
 local offsetx, offsety = object:GetOffset()
-SetShearX - Sets the object's x shear 
-1
+```
+
+## SetShearX
+Sets the object's x shear 
+
+```lua
 object:SetShearX(shearx[number])
-GetShearX - Gets the object's x shear 
-- Returns 1 value: shearx [number]
-1
+```
+
+## GetShearX
+Gets the object's x shear 
+
+> Returns 1 value: shearx [number]
+
+```lua
 local shearx = object:GetShearX()
-SetShearY - Sets the object's y shear 
-1
+```
+
+## SetShearY
+Sets the object's y shear 
+
+```lua
 object:SetShearY(sheary[number])
-GetShearY - Gets the object's y shear 
-- Returns 1 value: sheary [number]
-1
+```
+
+## GetShearY
+Gets the object's y shear 
+
+> Returns 1 value: sheary [number]
+
+```lua
 local sheary = object:GetShearY()
-SetShear - Sets the object's x and y shear 
-1
+```
+
+## SetShear
+Sets the object's x and y shear 
+
+```lua
 object:SetShear(shearx[number], sheary[number])
-GetShear - Gets the object's x and y shear 
-- Returns 2 values: shearx [number], sheary [number]
-1
+```
+
+## GetShear
+Gets the object's x and y shear 
+
+> Returns 2 values: shearx [number], sheary [number]
+
+```lua
 local shearx, sheary = object:GetShear()
-GetImageSize - Gets the object's image size 
-- Returns 2 values: imagewidth [number], imageheight [number]
-1
+```
+
+## GetImageSize
+Gets the object's image size 
+
+> Returns 2 values: imagewidth [number], imageheight [number]
+
+```lua
 local imagewidth, imageheight = object:GetImageSize()
-GetImageWidth - Gets the object's image width 
-- Returns 1 value: imagewidth [number]
-1
+```
+
+## GetImageWidth
+Gets the object's image width 
+
+> Returns 1 value: imagewidth [number]
+
+```lua
 local imagewidth = object:GetImageWidth()
-GetImageHeight - Gets the object's image height 
-- Returns 1 value: imageheight [number]
-1
+```
+
+## GetImageHeight
+Gets the object's image height 
+
+> Returns 1 value: imageheight [number]
+
+```lua
 local imageheight = object:GetImageHeight()
+```
