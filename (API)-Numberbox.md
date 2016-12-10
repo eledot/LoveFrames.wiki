@@ -16,60 +16,120 @@ numberbox:SetSize(200, 25)
 
 # Event Callbacks
 
-OnValueChanged - Called every time the object's calue changes 
-- Arguments passed: self [object], value [number]
-1
-2
-3
-4
+## OnValueChanged
+Called every time the object's calue changes 
+
+> Arguments passed: self [object], value [number]
+
+```lua
 local numberbox = loveframes.Create("numberbox")
 numberbox.OnValueChanged = function(object, value)
     print("The object's new value is " ..value)
 end
-Methods
-SetValue - Sets the object's value
-1
+```
+
+# Methods
+## SetValue
+Sets the object's value
+
+```lua
 object:SetText(value[number])
-GetValue - Gets the object's value 
-- Returns 1 value: value [number]
-1
+```
+
+## GetValue
+Gets the object's value 
+
+> Returns 1 value: value [number]
+
+```lua
 local value = object:GetText()
-SetIncreaseAmount - Sets the object's increase amount
-1
+```
+
+## SetIncreaseAmount
+Sets the object's increase amount
+
+```lua
 object:SetIncreaseAmount(amount[number])
-GetIncreaseAmount - Gets the object's increase amount 
-- Returns 1 value: increaseamount [number]
-1
+```
+
+## GetIncreaseAmount
+Gets the object's increase amount 
+
+> Returns 1 value: increaseamount [number]
+
+```lua
 local increaseamount = object:GetIncreaseAmount()
-SetDecreaseAmount - Sets the object's decrease amount
-1
+```
+
+## SetDecreaseAmount
+Sets the object's decrease amount
+
+```lua
 object:SetDecreaseAmount(amount[number])
-GetDecreaseAmount - Gets the object's decrease amount 
-- Returns 1 value: decreaseamount [number]
-1
+```
+
+## GetDecreaseAmount
+Gets the object's decrease amount 
+
+> Returns 1 value: decreaseamount [number]
+
+```lua
 local decreaseamount = object:GetDecreaseAmount()
-SetMax - Sets the object's maximum value
-1
+```
+
+## SetMax
+Sets the object's maximum value
+
+```lua
 object:SetMax(max[number])
-GetMax - Gets the object's maximum value 
-- Returns 1 value: max [number]
-1
+```
+
+## GetMax
+Gets the object's maximum value 
+
+> Returns 1 value: max [number]
+
+```lua
 local max = object:GetMax()
-SetMin - Sets the object's minimum value
-1
+```
+
+## SetMin
+Sets the object's minimum value
+
+```lua
 object:SetMin(min[number])
-GetMin - Gets the object's minimum value 
-- Returns 1 value: min [number]
-1
+```
+
+## GetMin
+Gets the object's minimum value 
+
+> Returns 1 value: min [number]
+
+```lua
 local min = object:GetMin()
-SetMinMax - Sets the object's minimum and maximum values
-1
+```
+
+## SetMinMax
+Sets the object's minimum and maximum values
+
+```lua
 object:SetMinMax(min[number], max[number])
-GetMinMax - Gets the object's minimum and maximum values 
-- Returns 2 values: minimum [number], maximum [number]
-1
+```
+
+## GetMinMax
+Gets the object's minimum and maximum values 
+
+> Returns 2 values: minimum [number], maximum [number]
+
+```lua
 local min, max = object:GetMinMax(min[number], max[number])
-ModifyValue - Modifies the object's value 
-- Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-1
+```
+
+## ModifyValue
+Modifies the object's value 
+
+> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
+
+```lua
 object:ModifyValue(type[string])
+```
