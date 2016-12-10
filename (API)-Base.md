@@ -14,7 +14,7 @@ Sets the object's position
 object:SetPos(x[number], y[number], center[boolean])
 ```
 
-SetX
+## SetX
 Sets the object's x position 
 
 > Note: If "true" is specified as a second argument then the object will be centered at the given position
