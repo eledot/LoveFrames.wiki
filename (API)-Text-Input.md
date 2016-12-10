@@ -94,67 +94,6 @@ end
 ```
 
 # Methods
-## RunKey
-Called when a key is pressed and needs to be processed into text. 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:RunKey(key[string], unicode[number])
-```
-
-## MoveIndicator
-Moves the object's indicator 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:MoveIndicator(num[number], exact[boolean])
-```
-## UpdateIndicator
-Updates the object's indicator 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:UpdateIndicator()
-```
-
-## AddIntoText
-Adds text into the object's text at a specific location 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:AddIntoText(text[string], position[number])
-```
-
-## RemoveFromText
-Removes a chracter from the object's text 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:AddIntoText(position[number])
-```
-
-## GetTextCollisions
-Gets collisions with the object's text and the mouse cursor 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:GetTextCollisions(x[number], y[number])`
-```
-
-## PositionText
-Positions the object's text 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-object:PositionText()
-```
 
 ## SetTextOffsetX
 Sets the object's text x offset
@@ -287,60 +226,6 @@ Gets whether or not the object is using multiline input
 local multiline = object:GetMultiline()
 ```
 
-## GetVerticalScrollBody
-Gets the object's vertical scroll body 
-
-> Returns 1 value: vscrollbody [object] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local vscrollbody = object:GetVerticalScrollBody()
-```
-
-## GetHorizontalScrollBody
-Gets the object's horizontal scroll body 
-
->Returns 1 value: hscrollbody [object] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local hscrollbody = object:GetHorizontalScrollBody()
-```
-
-## HasVerticalScrollBody
-Checks if the object has a vertical scroll body 
-
-> Returns 1 value: hasvscrollbody [bool] 
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local hasvscrollbody = object:HasVerticalScrollBody()
-```
-
-## HasHorizontalScrollBody
-Checks if the object has a horizontal scroll body 
-
-> Returns 1 value: hashscrollbody [bool] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local hashscrollbody = object:HasHorizontalScrollBody()
-```
-
-## GetLineNumbersPanel
-Gets the object's line numbers panel 
-
-> Returns 1 value: panel [object] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local panel = object:GetLineNumbersPanel()
-```
-
 ## GetTextX
 Gets the x position of the object's text 
 
@@ -420,27 +305,6 @@ Toggles the line numbers panel
 object:ShowLineNumbers(show_line_numbers[bool])
 ```
 
-## GetItemWidth
-Gets object's item width 
-
-> Returns 1 value: itemwidth [number] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local itemwidth = object:GetItemWidth()
-```
-
-## GetItemHeight
-Gets object's item height 
-
-> Returns 1 value: itemheight [number] 
-
-> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-
-```lua
-local itemheight = object:GetItemHeight()
-```
 
 ## SetTabReplacement
 Sets what characters should be used to replace tab characters
@@ -557,4 +421,117 @@ Gets the object's value
 
 ```lua
 local value = object:GetValue()
+```
+
+# Internal Methods
+These methods are used by the object internally. You should not use them unless you know what you are doing.
+
+## RunKey
+Called when a key is pressed and needs to be processed into text. 
+
+```lua
+object:RunKey(key[string], unicode[number])
+```
+## MoveIndicator
+Moves the object's indicator 
+
+```lua
+object:MoveIndicator(num[number], exact[boolean])
+```
+## UpdateIndicator
+Updates the object's indicator 
+
+```lua
+object:UpdateIndicator()
+```
+
+## AddIntoText
+Adds text into the object's text at a specific location 
+
+```lua
+object:AddIntoText(text[string], position[number])
+```
+
+## RemoveFromText
+Removes a chracter from the object's text 
+
+```lua
+object:AddIntoText(position[number])
+```
+
+## GetTextCollisions
+Gets collisions with the object's text and the mouse cursor 
+
+```lua
+object:GetTextCollisions(x[number], y[number])`
+```
+
+## PositionText
+Positions the object's text 
+
+```lua
+object:PositionText()
+```
+
+## GetVerticalScrollBody
+Gets the object's vertical scroll body 
+
+> Returns 1 value: vscrollbody [object] 
+
+```lua
+local vscrollbody = object:GetVerticalScrollBody()
+```
+
+## GetHorizontalScrollBody
+Gets the object's horizontal scroll body 
+
+>Returns 1 value: hscrollbody [object] 
+
+```lua
+local hscrollbody = object:GetHorizontalScrollBody()
+```
+
+## HasVerticalScrollBody
+Checks if the object has a vertical scroll body 
+
+> Returns 1 value: hasvscrollbody [bool] 
+
+```lua
+local hasvscrollbody = object:HasVerticalScrollBody()
+```
+
+## HasHorizontalScrollBody
+Checks if the object has a horizontal scroll body 
+
+> Returns 1 value: hashscrollbody [bool] 
+
+```lua
+local hashscrollbody = object:HasHorizontalScrollBody()
+```
+
+## GetLineNumbersPanel
+Gets the object's line numbers panel 
+
+> Returns 1 value: panel [object] 
+
+```lua
+local panel = object:GetLineNumbersPanel()
+```
+
+## GetItemWidth
+Gets object's item width 
+
+> Returns 1 value: itemwidth [number] 
+
+```lua
+local itemwidth = object:GetItemWidth()
+```
+
+## GetItemHeight
+Gets object's item height 
+
+> Returns 1 value: itemheight [number] 
+
+```lua
+local itemheight = object:GetItemHeight()
 ```
