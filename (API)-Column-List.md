@@ -48,26 +48,29 @@ list.OnScroll = function(object)
 end
 ```
 
-OnRowRightClicked - Called when a row is right-clicked 
-- Arguments passed: parent [object], row [object], data [table]
-1
-2
-3
-4
+## OnRowRightClicked
+Called when a row is right-clicked 
+
+> Arguments passed: parent [object], row [object], data [table]
+
+```lua
 local list = loveframes.Create("list")
 list.OnRowRightClicked = function(parent, row, data)
     print("A row was right-clicked.")
 end
-OnRowSelected - Called when a row is selected 
-- Arguments passed: parent [object], row [object], data [table]
-1
-2
-3
-4
+```
+
+## OnRowSelected
+Called when a row is selected 
+
+> Arguments passed: parent [object], row [object], data [table]
+
+```lua
 local list = loveframes.Create("list")
 list.OnRowSelected = function(parent, row, data)
     print("A row was selected.")
 end
+```
 
 Methods
 ## AdjustColumns
