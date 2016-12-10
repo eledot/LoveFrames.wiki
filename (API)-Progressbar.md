@@ -58,64 +58,129 @@ end
 ```
 # Event Callbacks
 
-OnComplete - Called when the object reaches it's maximum value 
-- Arguments passed: self [object]
-1
-2
-3
-4
+## OnComplete
+Called when the object reaches it's maximum value 
+
+> Arguments passed: self [object]
+
+```lua
 local progressbar = loveframes.Create("progressbar")
 progressbar.OnComplete = function(object)
     print("Complete!")
 end
-Methods
-SetMax - Sets the object's maximum value
-1
+```
+
+# Methods
+## SetMax
+Sets the object's maximum value
+
+```lua
 object:SetMax(max[number])
-GetMax - Gets the object's maximum value 
-- Returns 1 value: max [number]
-1
+```
+
+## GetMax
+Gets the object's maximum value 
+
+> Returns 1 value: max [number]
+
+```lua
 local max = object:GetMax()
-SetMin - Sets the object's minimum value
-1
+```
+
+## SetMin
+Sets the object's minimum value
+
+```lua
 object:SetMin(min[number])
-GetMin - Gets the object's minimum value 
-- Returns 1 value: min [number]
-1
+```
+
+## GetMin
+Gets the object's minimum value 
+
+> Returns 1 value: min [number]
+
+```lua
 local min = object:GetMin()
-SetMinMax - Sets the object's minimum and maximum values
-1
+```
+
+## SetMinMax
+Sets the object's minimum and maximum values
+
+```lua
 object:SetMinMax(min[number], max[number])
-GetMinMax - Gets the object's minimum and maximum values 
-- Returns 2 values: minimum [number], maximum [number]
-1
+```
+
+## GetMinMax
+Gets the object's minimum and maximum values 
+
+> Returns 2 values: minimum [number], maximum [number]
+
+```lua
 local min, max = object:GetMinMax(min[number], max[number])
-SetValue - Sets the object's value
-1
+```
+
+## SetValue
+Sets the object's value
+
+```lua
 object:SetValue(value[number])
-GetValue - Gets the object's value 
-- Returns 1 value: value [number]
-1
+```
+
+## GetValue
+Gets the object's value 
+
+> Returns 1 value: value [number]
+
+```lua
 local value = object:GetValue()
-SetLerp - Sets whether the object should lerp or not
-1
+```
+
+## SetLerp
+Sets whether the object should lerp or not
+
+```lua
 object:SetLerp(lerp[boolean])
-GetLerp - Gets whether the object should lerp or not 
-- Returns 1 value: lerp [boolean]
-1
+```
+
+## GetLerp
+Gets whether the object should lerp or not 
+
+> Returns 1 value: lerp [boolean]
+
+```lua
 local lerp = object:GetLerp()
-SetLerpRate - Sets the rate at which the object should lerp
-1
+```
+
+## SetLerpRate
+Sets the rate at which the object should lerp
+
+```lua
 object:SetLerpRate(lerp[number])
-GetLerpRate - Gets the rate at which the object should lerp 
-- Returns 1 value: lerprate [number]
-1
+```
+
+## GetLerpRate
+Gets the rate at which the object should lerp 
+
+> Returns 1 value: lerprate [number]
+
+```lua
 local lerprate = object:GetLerpRate()
-GetCompleted - Gets whether or not the object has reached it's maximum value 
-- Returns 1 value: completed [boolean]
-1
+```
+
+## GetCompleted
+Gets whether or not the object has reached it's maximum value 
+
+> Returns 1 value: completed [boolean]
+
+```lua
 local completed = object:GetCompleted()
-GetBarWidth - Gets the object's bar width 
-- Returns 1 value: bar width [number]
-1
+```
+
+## GetBarWidth
+Gets the object's bar width 
+
+> Returns 1 value: bar width [number]
+
+```lua
 local completed = object:GetCompleted()
+```
