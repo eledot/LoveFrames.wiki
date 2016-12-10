@@ -1,4 +1,4 @@
-> Warning: The list object uses a stencil mask to prevent it's children from drawing outside it's boundaries. Other objects (such as the textinput object) also use stencil masks and will break the list object's stencil mask if placed inside the list object's children table (ex: list:AddItem(textinput)). This is due to the way stencil masks work in LOVE.
+> Warning: The list object uses a stencil mask to prevent it's children from drawing outside it's boundaries. Other objects (such as the `textinput` object) also use stencil masks and will break the list object's stencil mask if placed inside the list object's children table (ex: `list:AddItem(textinput)`). This is due to the way stencil masks work in LOVE.
 
 # Information
 The list object displays multiple objects in a scrollable area. The list object can be set to scroll vertically or horizontally.
@@ -120,80 +120,166 @@ end
 
 # Event Callbacks
 
-OnScroll - Called every time the list is scrolled 
-- Arguments passed: self [object]
-1
-2
-3
-4
+## OnScroll
+Called every time the list is scrolled 
+
+> Arguments passed: self [object]
+
+```lua
 local list = loveframes.Create("list")
 list.OnScroll = function(object)
     print("The list was scrolled.")
 end
-Methods
-AddItem - Adds an item to the object
-1
+```
+
+# Methods
+## AddItem
+Adds an item to the object
+
+```lua
 object:AddItem(item[object])
-RemoveItem - Removes an item from the list
-1
+```
+
+## RemoveItem
+Removes an item from the list
+
+```lua
 object:RemoveItem(item[object])
-CalculateSize - Calculates the object's size 
-- Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-1
+```
+
+## CalculateSize
+Calculates the object's size 
+
+> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
+
+```lua
 object:CalculateSize()
-RedoLayout - Re-organizes the layout of the object's items 
-- Note: This method is used by the object internally. You should not use it unless you know what you are doing.
-1
+```
+
+## RedoLayout
+Re-organizes the layout of the object's items 
+
+> Note: This method is used by the object internally. You should not use it unless you know what you are doing.
+
+```lua
 object:RedoLayout()
-SetDisplayType - Sets the objects display type. Can be vertical or horizontal.
-1
+```
+
+## SetDisplayType
+Sets the objects display type. Can be vertical or horizontal.
+
+```lua
 object:SetDisplayType(displaytype[string])
-GetDisplayType - Gets the objects display type. 
-- Returns 1 value: display type [string]
-1
+```
+
+## GetDisplayType
+Gets the objects display type. 
+
+> Returns 1 value: display type [string]
+
+```lua
 local displaytype = object:GetDisplayType()
-SetPadding - Sets the object's padding.
-1
+```
+
+## SetPadding
+Sets the object's padding.
+
+```lua
 object:SetPadding(padding[number])
-SetSpacing - Sets the object's spacing.
-1
+```
+
+## SetSpacing
+Sets the object's spacing.
+
+```lua
 object:SetSpacing(spacing[number])
-Clear - Removes all of the object's items.
-1
+```
+
+## Clear
+Removes all of the object's items.
+
+```lua
 object:Clear()
-GetScrollBar - Gets the objects scroll bar. 
-- Returns 1 value: scroll bar [object]
-1
+```
+
+## GetScrollBar
+Gets the objects scroll bar. 
+
+> Returns 1 value: scroll bar [object]
+
+```lua
 local scrollbar = object:GetScrollBar()
-SetAutoScroll - Sets whether the object should auto scroll when a new item is added. If set to true, the object will scroll to the end of itself when a new item is added to it.
-1
+```
+
+## SetAutoScroll
+Sets whether the object should auto scroll when a new item is added. If set to true, the object will scroll to the end of itself when a new item is added to it.
+
+```lua
 object:SetAutoScroll(autoscroll[boolean])
-SetButtonScrollAmount - Sets the amount that the object's scroll buttons will scroll the object's list items by
-1
+```
+
+## SetButtonScrollAmount
+Sets the amount that the object's scroll buttons will scroll the object's list items by
+
+```lua
 object:SetButtonScrollAmount(scrollamount[number])
-GetButtonScrollAmount - Sets the amount that the object's scroll buttons will scroll the object's list items by 
-- Returns 1 value: scroll amount [number]
-1
+```
+
+## GetButtonScrollAmount
+Sets the amount that the object's scroll buttons will scroll the object's list items by 
+
+> Returns 1 value: scroll amount [number]
+
+```lua
 local scrollamount = object:GetButtonScrollAmount()
-SetMouseWheelScrollAmount - Sets the amount that the mouse wheel will scroll the object's list items by
-1
+```
+
+## SetMouseWheelScrollAmount
+Sets the amount that the mouse wheel will scroll the object's list items by
+
+```lua
 object:SetMouseWheelScrollAmount(scrollamount[number])
-GetMouseWheelScrollAmount - Gets the mouse wheel's scroll amount 
-- Returns 1 value: scroll amount [number]
-1
+```
+
+## GetMouseWheelScrollAmount
+Gets the mouse wheel's scroll amount 
+
+> Returns 1 value: scroll amount [number]
+
+```lua
 local scrollamount = object:GetMouseWheelScrollAmount()
-EnableHorizontalStacking - Sets whether or not the object's list items should be allow to stack horizontally 
-- Note: Horizontal stacking only applies to this object when it's display mode is set to "vertical"
-1
+```
+
+## EnableHorizontalStacking
+Sets whether or not the object's list items should be allow to stack horizontally
+
+> Note: Horizontal stacking only applies to this object when it's display mode is set to "vertical"
+
+```lua
 object:EnableHorizontalStacking(stacking[boolean])
-GetHorizontalStacking - Gets whether or not the object's list items should be allow to stack horizontally 
-- Returns 1 value: stacking [boolean]
-1
+```
+
+## GetHorizontalStacking
+Gets whether or not the object's list items should be allow to stack horizontally 
+
+> Returns 1 value: stacking [boolean]
+
+```lua
 local stacking = object:GetHorizontalStacking()
-SetDTScrolling - Sets whether or not the object should use delta time when caclulating how many pixels it's scrollbar needs to move 
-1
+```
+
+## SetDTScrolling
+Sets whether or not the object should use delta time when caclulating how many pixels it's scrollbar needs to move 
+
+```lua
 object:SetDTScrolling(dtscrolling[boolean])
-GetDTScrolling - Gets whether or not the object should use delta time when caclulating how many pixels it's scrollbar needs to move 
-- Returns 1 value: dtscrolling [boolean]
-1
+```
+
+## GetDTScrolling
+Gets whether or not the object should use delta time when caclulating how many pixels it's scrollbar needs to move 
+
+> Returns 1 value: dtscrolling [boolean]
+
+```lua
 local dtscrolling = object:GetDTScrolling()
+```
