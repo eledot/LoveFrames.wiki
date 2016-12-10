@@ -17,5 +17,6 @@ panel:SetPos(5, 30)
 # Event Callbacks
 
 The panel object has no unique event callbacks.
-Methods
+
+# Methods
 The panel object has no unique methods.
